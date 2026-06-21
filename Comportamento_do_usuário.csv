@@ -1,0 +1,306 @@
+# ----------------------------------------
+# Comportamento do usuário
+# Conta: Davi dos Santos
+# Propriedade: Magic Evoker
+# ----------------------------------------
+#  
+# Data de início: 20260514
+# Data de término: 20260610
+Usuários ativos,Novos usuários,Tempo médio de engajamento por usuário ativo,Contagem de eventos
+409,373,7030.048899755501,115027
+
+#  
+# Data de início: 20260514
+# Data de término: 20260610
+Título da página e classe da tela,Visualizações,Usuários ativos,Contagem de eventos,Taxa de rejeição
+Magic Evoker - Jogo de Cartas Online,97911,373,107045,0.09579100145137881
+Login | Magic Evoker,1844,159,4425,0.08064516129032258
+Galeria de Cartas | Magic Evoker,1347,100,1492,0.005649717514124294
+Magic Evoker — Jogo de Cartas Online Gratuito,522,91,956,0.13720316622691292
+Ranking Global | Magic Evoker,478,54,519,0.003472222222222222
+Devlog | Magic Evoker,220,71,245,0.005988023952095809
+Magic Evoker - Update 1.4.5,105,42,126,0
+Criar Conta | Magic Evoker,77,57,114,0.01639344262295082
+Season 2 Battle Pass Update | Magic Evoker,46,26,47,0.023809523809523808
+🎥 Creator Program - Evoker | Magic Evoker,15,12,15,0
+Magic Evoker - Juego de cartas online,14,1,15,0
+Equipe | Magic Evoker,10,9,10,0
+Magic Evoker - Trò chơi thẻ bài trực tuyến,6,1,6,0
+"Devlog #3 - Ajustes, melhorias e evolução do jogo | Magic Evoker",2,2,2,0
+Sobre o Jogo | Magic Evoker,2,2,2,0
+DEVLOG - 1.4.0 ON! | Magic Evoker,1,1,1,0
+Magic Evoker - Joc de cărți online,1,1,1,0
+Magic Evoker - Online Card Game,1,1,2,0
+Magic Evoker — Trò chơi thẻ bài trực tuyến miễn phí,1,1,1,0
+Termos de Uso | Magic Evoker,1,1,1,0
+Tạo tài khoản | Magic Evoker,1,1,1,0
+Version 1.4.0 - Coming soon! | Magic Evoker,1,1,1,0
+
+#  
+# Data de início: 20260514
+# Data de término: 20260610
+Primera origem / mídia do usuário,Usuários ativos
+(direct) / (none),344
+google / organic,29
+checkout.stripe.com / referral,8
+find-my-saas.com / referral,6
+l.instagram.com / referral,6
+ig / social,5
+reddit.com / referral,5
+youtube.com / referral,3
+bing / organic,1
+chatgpt.com / (not set),1
+facebook.com / referral,1
+
+#  
+# Data de início: 20260514
+# Data de término: 20260610
+Origem / mídia da sessão,Sessões
+(direct) / (none),2591
+google / organic,208
+checkout.stripe.com / referral,68
+find-my-saas.com / referral,6
+l.instagram.com / referral,6
+ig / social,5
+reddit.com / referral,5
+youtube.com / referral,5
+bing / organic,2
+chatgpt.com / (not set),1
+facebook.com / referral,1
+
+#  
+# Data de início: 20260514
+# Data de término: 20260610
+Nº dia,returning,new
+0000,15,7
+0001,16,3
+0002,16,7
+0003,17,8
+0004,21,9
+0005,23,15
+0006,21,18
+0007,24,6
+0008,28,12
+0009,24,26
+0010,25,24
+0011,24,8
+0012,27,23
+0013,23,15
+0014,30,20
+0015,26,26
+0016,34,31
+0017,29,6
+0018,29,12
+0019,28,17
+0020,25,9
+0021,26,9
+0022,27,14
+0023,32,4
+0024,28,15
+0025,29,10
+0026,27,7
+0027,35,14
+
+# Quais são as diferenças entre as atividades nas suas plataformas?
+# Data de início: 20260514
+# Data de término: 20260610
+Plataforma,Eventos principais
+web,10
+
+#  
+# Data de início: 20260514
+# Data de término: 20260610
+Cidade,Usuários ativos
+Rio de Janeiro,64
+Boardman,25
+Sao Paulo,22
+Campinas,11
+Moscow,8
+Mexico City,7
+Sao Jose dos Campos,7
+Cacapava,6
+Irece,6
+New York,6
+Craiova,5
+Presidente Prudente,5
+Salvador,5
+Sao Jose do Rio Preto,5
+Americana,4
+Ciudad de la Costa,4
+Council Bluffs,4
+Paris,4
+Aspen,3
+Bucharest,3
+Chennai,3
+Florianopolis,3
+Fortaleza,3
+Guapimirim,3
+Homiel,3
+Istra,3
+Manaus,3
+Nova Odessa,3
+Recife,3
+Szczecin,3
+Teresopolis,3
+Vienna,3
+Altoona,2
+Balneario Picarras,2
+Dois Vizinhos,2
+Feira de Santana,2
+Gdansk,2
+Greater Noida,2
+Guatemala City,2
+Ho Chi Minh City,2
+Huancayo,2
+Kremenchuk,2
+Moji-Mirim,2
+Morlanwelz,2
+Nizhny Novgorod,2
+North Bergen,2
+Nova Friburgo,2
+Paulista,2
+Presidente Epitacio,2
+Presidente Venceslau,2
+Ramos Arizpe,2
+Santa Ana Nextlalpan,2
+Santa Maria,2
+Santana,2
+Tres Rios,2
+Tubarao,2
+Vila Velha,2
+Vitoria,2
+Warsaw,2
+Agualva-Cacem,1
+Algiers,1
+Amparo,1
+Araguari,1
+Arapongas,1
+Araucaria,1
+Arlington Heights,1
+Assis,1
+Bac Lieu,1
+Bangkok,1
+Barnaul,1
+Barranquilla,1
+Barretos,1
+Bauru,1
+Belem,1
+Belo Horizonte,1
+Berlin,1
+Bhubaneswar,1
+Biguacu,1
+Botosani,1
+Brandon,1
+Brisbane,1
+Buenos Aires,1
+Cabo de Santo Agostinho,1
+Cacoal,1
+Caloocan,1
+Calpella,1
+Cande,1
+Chapeco,1
+Cheboksary,1
+Chicago,1
+Concepcion,1
+Cutral Co,1
+Da Nang,1
+Delhi,1
+Dunaharaszti,1
+Duque de Caxias,1
+Dusseldorf,1
+East District,1
+Ecatepec de Morelos,1
+El Pato,1
+Elma Center,1
+Estancia,1
+Faenza,1
+Fort Worth,1
+Funes,1
+Garland,1
+Gifhorn,1
+Goiania,1
+Guarapuava,1
+Guarulhos,1
+Hanoi,1
+Huaraz,1
+Irati,1
+Itajai,1
+Itaperuna,1
+Itaquaquecetuba,1
+Itatiaia,1
+Ituiutaba,1
+Jaboatao dos Guararapes,1
+Jakarta,1
+Jarinu,1
+Kanash,1
+Klimovsk,1
+Kolkata,1
+Lipa City,1
+Llanelli,1
+Madrid,1
+Malaga,1
+Mar del Plata,1
+Maracanau,1
+Marechal Candido Rondon,1
+Marica,1
+Mendoza,1
+Mersin,1
+Minsk,1
+Miracema,1
+Mobile,1
+Montevideo,1
+Montreal,1
+Mysuru,1
+New Delhi,1
+Novocheboksarsk,1
+Odos,1
+Olinda,1
+Palmeira dos Indios,1
+Panama City,1
+Paragominas,1
+Parauapebas,1
+Paulinia,1
+Penapolis,1
+Piracicaba,1
+Ploiesti,1
+Porto Velho,1
+Prague,1
+Puebla,1
+Quezon City,1
+Rajshahi,1
+Rangpur,1
+Resistencia,1
+Ribeirao Preto,1
+Rio das Ostras,1
+Rio do Sul,1
+Rome,1
+Salto,1
+San Francisco,1
+San Jacinto,1
+Sangonera la Seca,1
+Santa Maria da Vitoria,1
+Santa Rosa,1
+Santarem,1
+Santos,1
+Sao Joao Batista,1
+Sao Pedro da Aldeia,1
+Schuttorf,1
+Serra,1
+Siemiatycze,1
+Sochi,1
+Sousa,1
+State College,1
+Targu Mures,1
+Teresina,1
+Thessaloniki,1
+Viana,1
+Vigo,1
+Vyshneve,1
+Xanxere,1
+Zwaanshoek,1
+
+#  
+# Data de início: 20260514
+# Data de término: 20260610
+Nome do público-alvo,Usuários ativos
+All Users,409
